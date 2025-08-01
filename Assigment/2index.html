@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise</title>
+</head>
+<body>
+    <script>
+        function findHCF(a,b){
+            while(b !==0){
+                let temp = b;
+                b =a%b;
+                a=temp
+            }
+            return a;
+    
+        }
+        function findLCM(a,b){
+            return(a*b)/findHCF(a,b);
+        }
+        console.log("HCF:",findHCF(12,16));
+        console.log("LCM:",findLCM(12,16));
+    </script>
+</body>
+</html>

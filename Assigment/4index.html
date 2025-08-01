@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise5</title>
+</head>
+<body>
+    <script>
+        function
+        calculateAgge(birthDateString){
+            let today=new Date();
+            let birthDate=new
+            Date(birthDateString);
+            let age=today.getFullYear()-
+            birthDate.getFullYear();
+            let monthDiff=today.getMonth();
+            birthDate.getMonth();
+            let dayDiff = today.getDate()-
+            birthDate.getDate();
+            if(monthDiff<0||(monthDiff==0&& dayDiff<0)){
+                age--;
+            }
+return age;
+            
+        }
+        console.log(calculateAgge("2001-05-20"));
+    </script>
+</body>
+</html>
